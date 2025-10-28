@@ -101,24 +101,25 @@
 .hero_section .hero_content .main_content .hero_form form {
   gap: 30px;
 }
-.hero_section .hero_content .main_content .hero_form form input {
-  border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.9);
+.hero_section .hero_content .main_content .hero_form form .input-group {
+  border-bottom: 1px solid #fff;
+}
+.hero_section .hero_content .main_content .hero_form form .input-group input {
+  border: 0px;
   border-radius: 0;
   background-color: transparent;
   padding: 0;
 }
-.hero_section .hero_content .main_content .hero_form form input::-moz-placeholder {
+.hero_section .hero_content .main_content .hero_form form .input-group input::-moz-placeholder {
   color: white;
 }
-.hero_section .hero_content .main_content .hero_form form input::placeholder {
+.hero_section .hero_content .main_content .hero_form form .input-group input::placeholder {
   color: white;
 }
-.hero_section .hero_content .main_content .hero_form form input:focus {
+.hero_section .hero_content .main_content .hero_form form .input-group input:focus {
   color: #fff;
   box-shadow: none;
   background: transparent;
-  border-bottom: 1px solid #FBC718;
 }
 .hero_section .hero_content .main_content .btn-primary {
   background-color: #FBC718;

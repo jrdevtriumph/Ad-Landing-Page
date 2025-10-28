@@ -129,22 +129,24 @@ $color_2 : #000033;
                 form {
                     gap: 30px;
 
-                    input {
-                        border: none;
-                        border-bottom: 1px solid rgba(#fff, 0.9);
-                        border-radius: 0;
-                        background-color: transparent;
-                        padding: 0;
+                    .input-group {
+                        border-bottom: 1px solid #fff;
 
-                        &::placeholder {
-                            color: rgba(#fff, 1);
-                        }
+                        input {
+                            border: 0px;
+                            border-radius: 0;
+                            background-color: transparent;
+                            padding: 0;
 
-                        &:focus {
-                            color: #fff;
-                            box-shadow: none;
-                            background: transparent;
-                            border-bottom: 1px solid $color_1;
+                            &::placeholder {
+                                color: rgba(#fff, 1);
+                            }
+
+                            &:focus {
+                                color: #fff;
+                                box-shadow: none;
+                                background: transparent;
+                            }
                         }
                     }
                 }
