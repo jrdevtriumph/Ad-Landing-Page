@@ -121,6 +121,12 @@
   box-shadow: none;
   background: transparent;
 }
+.hero_section .hero_content .main_content .hero_form form .input-group input:focus::-moz-placeholder {
+  color: white;
+}
+.hero_section .hero_content .main_content .hero_form form .input-group input:focus::placeholder {
+  color: white;
+}
 .hero_section .hero_content .main_content .btn-primary {
   background-color: #FBC718;
   border-color: #FBC718;

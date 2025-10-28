@@ -146,6 +146,10 @@ $color_2 : #000033;
                                 color: #fff;
                                 box-shadow: none;
                                 background: transparent;
+                                // Update parent border color on focus
+                                &::placeholder {
+                                    color: rgba(#fff, 1);
+                                }
                             }
                         }
                     }
