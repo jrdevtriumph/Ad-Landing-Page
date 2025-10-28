@@ -102,5 +102,63 @@ $color_2 : #000033;
 
     .hero_content {
         z-index: 1; 
+
+        .navigation {
+            .navbar {
+                .nav-link {
+                    color: $color_1;
+
+                    &:hover {
+                        color: darken($color_1, 10%);
+                    }
+                }
+            }
+        }
+
+        .main_content {
+            margin-top: auto; 
+
+            .type-cycle {
+                color: $color_1;
+            }
+
+            .hero_form {
+                background-color: rgba($color_2, 0.8);
+                border: 1px solid rgba($color_1, 0.3);
+
+                form {
+                    gap: 30px;
+
+                    input {
+                        border: none;
+                        border-bottom: 1px solid rgba(#fff, 0.9);
+                        border-radius: 0;
+                        background-color: transparent;
+                        padding: 0;
+
+                        &::placeholder {
+                            color: rgba(#fff, 1);
+                        }
+
+                        &:focus {
+                            color: #fff;
+                            box-shadow: none;
+                            background: transparent;
+                            border-bottom: 1px solid $color_1;
+                        }
+                    }
+                }
+            }
+
+            .btn-primary {
+                background-color: $color_1;
+                border-color: $color_1;
+
+                &:hover {
+                    background-color: darken($color_1, 10%);
+                    border-color: darken($color_1, 10%);
+                }
+            }
+        }
     }
 }

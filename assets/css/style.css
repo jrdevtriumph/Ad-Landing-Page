@@ -81,4 +81,50 @@
 }
 .hero_section .hero_content {
   z-index: 1;
+}
+.hero_section .hero_content .navigation .navbar .nav-link {
+  color: #FBC718;
+}
+.hero_section .hero_content .navigation .navbar .nav-link:hover {
+  color: rgb(220.1872340426, 170.6212765957, 3.8127659574);
+}
+.hero_section .hero_content .main_content {
+  margin-top: auto;
+}
+.hero_section .hero_content .main_content .type-cycle {
+  color: #FBC718;
+}
+.hero_section .hero_content .main_content .hero_form {
+  background-color: rgba(0, 0, 51, 0.8);
+  border: 1px solid rgba(251, 199, 24, 0.3);
+}
+.hero_section .hero_content .main_content .hero_form form {
+  gap: 30px;
+}
+.hero_section .hero_content .main_content .hero_form form input {
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 0;
+  background-color: transparent;
+  padding: 0;
+}
+.hero_section .hero_content .main_content .hero_form form input::-moz-placeholder {
+  color: white;
+}
+.hero_section .hero_content .main_content .hero_form form input::placeholder {
+  color: white;
+}
+.hero_section .hero_content .main_content .hero_form form input:focus {
+  color: #fff;
+  box-shadow: none;
+  background: transparent;
+  border-bottom: 1px solid #FBC718;
+}
+.hero_section .hero_content .main_content .btn-primary {
+  background-color: #FBC718;
+  border-color: #FBC718;
+}
+.hero_section .hero_content .main_content .btn-primary:hover {
+  background-color: rgb(220.1872340426, 170.6212765957, 3.8127659574);
+  border-color: rgb(220.1872340426, 170.6212765957, 3.8127659574);
 }/*# sourceMappingURL=style.css.map */
